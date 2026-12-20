@@ -2,7 +2,7 @@
 # True Jesus Church PowerPoint (VB.NET)
 > **Archived:** This project is no longer actively maintained, and new features or fixes are not expected. It has been superseded by [tjc-information](https://github.com/calebchanwy/tjc-information), which is the recommended project for ongoing development. Existing releases remain available for anyone who still needs this version.
 ## Overview
-True Jesus Church PowerPoint (VB.NET) is a desktoped-based application developed in VB.NET, used to display Bible verses and relevant information for members in church services in the True Jesus Church. It is built around using Microsoft PowerPoint as the view and uses Windows Forms as the form/controller. This is currently being transitioned to being built on the Electron and Node.js framework at: [tjc-service](https://github.com/calebchanwy/tjc-service)
+True Jesus Church PowerPoint (VB.NET) is a desktoped-based application developed in VB.NET, used to display Bible verses and relevant information for members in church services in the True Jesus Church. It is built around using Microsoft PowerPoint as the view and uses Windows Forms as the form/controller.
 
 ## Releases
 [**Latest Release**](https://github.com/calebchanwy/tjc-powerpoint/releases/latest)
